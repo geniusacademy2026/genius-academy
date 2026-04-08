@@ -1,0 +1,549 @@
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(45deg, #1e3c72, #2a5298);
+    color: white;
+    padding: 10px 20px;
+    box-shadow: 0px 2px 10px rgba(0,0,0,0.3);
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 40px;
+    height: 40px;
+}
+
+/* Menu */
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.navbar ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+.navbar ul li a:hover{
+    color: yellow;
+    background: rgba(255,255,255,0.2);
+}
+
+.navbar li {
+    cursor: pointer;
+}
+
+/* Hero */
+.hero {
+    position: relative;
+    height: 100vh;
+    min-height:  500px;
+    background:
+        linear-gradient(rgba(0,0,0,0.2),
+ rgba(0,0,0,0.5)),
+        url("images/college.jpg") center/cover no-repeat;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero::before{
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background: rgba(0,0,0,0.1);
+}
+
+.hero h1 {
+    font-size: 50px;
+    color: white;
+    font-weight: bold;
+    text-shadow: 0 0 10px rgba(0, 0, 0, 0.7);
+}
+.hero p {
+    font-size: 18px;
+    color: white;
+    margin-top: 10px;
+    text-shadow: 0 0 8px rgba(0,0,0,0.6);
+}
+
+.slogan{
+    font-size: 20px;
+    color: #ffd700;
+    font-weight: bold;
+    margin-top: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-shadow: 1px 1px 6px black;
+}
+
+.hero button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: #ffd700;
+    border: none;
+    cursor: pointer;
+    border-radius: 30px;
+    font-weight: bold;
+    align-items: center;
+    width: auto;
+    transition: 0.3s;
+}
+
+.hero button:hover{
+    background: orange;
+    transform: scale(1.05);
+}
+
+.hero-content {
+  position: relative;
+  color: white;
+  text-align: center;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* Teachers */
+.teachers {
+    text-align: center;
+    padding: 40px;
+}
+
+/* Why Section */
+.why {
+  text-align: center;
+  padding: 30px 20px;
+  margin-top: 7px; /* gap add */
+  background: none; /* background remove */
+  color: #333;
+}
+
+.why h2 {
+  font-size: 32px;
+  margin-bottom: 35px;
+}
+
+.why-box {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.why-box p {
+  background: #f1f1f1;
+  padding: 10px 18px;
+  color: rgb(5, 5, 5);
+  padding: 10px 20px;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  font-weight: 500;
+
+  /* glow effect */
+  box-shadow: 0 0 10px rgba(0, 242, 254, 0.6);
+  transition: 0.3s;
+}
+
+.why-box p :hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(0, 242, 254, 0.9);
+}
+
+.meditation {
+  display: flex;
+  align-items: center;
+  justify-content: center;  /* center align */
+  padding: 80px 0;
+  gap: 30px;
+}
+
+/* TEXT CENTER SHIFT */
+.meditation-text {
+  width: 40;
+  margin-left: 8%;
+  margin-top: -15%;
+}
+
+/* IMAGE */
+.meditation-img{
+  width: 50%;
+  margin-right: 5%;
+  margin-top: -22%;
+  padding: 80px 0;
+}
+
+.meditation-text h2 {
+  background: linear-gradient(to right, #ff9800, #ff3d00);
+  -webkit-background-clip: text;
+  font-size: 32px;
+  color: transparent;
+  font-weight: bold;
+  line-height: 1.4;
+  white-space: nowrap;
+  margin-bottom: 20px;
+  margin-top: -36%;
+  transform: translateY(-20px);
+
+  /* Highlight style */
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.meditation-text p {
+  margin: 12px 0;
+  font-size: 20px;
+  color: #2a17d3;
+  margin-left: 8%;
+}
+
+/* RIGHT IMAGE */
+.meditation-img {
+  width: 80%;
+  margin-left: 5%;
+  margin-top: -15%;
+}
+
+.meditation-img img {
+  width: 100%;
+  border-radius: 20px;
+}
+
+.sports {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 0;
+  flex-direction: row;
+}
+
+/* LEFT IMAGE */
+.sports-img {
+  width: 45%;
+  margin-top: -45%;
+  margin-left: -8%;
+
+}
+
+.sports-img img {
+  width: 100%;
+  border-radius: 20px;
+}
+
+/* RIGHT TEXT */
+.sports-text {
+  width: 40%;
+  margin-left: 6%;
+  transform: translateY(-20px);
+  margin-top: -40%;
+}
+
+/* HEADING (premium style) */
+.sports-text h2 {
+  background: linear-gradient(#ff9800, #ff3d00);
+  -webkit-background-clip: text;
+  font-size: 34px;
+  color: transparent;
+  font-weight: bold;
+  line-height: 1.4;
+  white-space: nowrap;
+  text-shadow: 0 0 1px rgba(255, 106, 0, 0.5);
+  margin-bottom: 20px;
+  margin-top: -20px;
+  letter-spacing: 2px;
+  transform: translateY(-20px);
+  text-transform: uppercase;
+}
+
+.meditation-text span,
+.sports-text span {
+  display: block;
+  margin-left: 40px;
+}
+
+/* POINTS */
+.sports-text p {
+  font-size: 20px;
+  margin: 11px 0;
+  color: #200fb3;
+  margin-left: 8%;
+}
+
+/* LAST LINE */
+.sports-text .note {
+  margin-top: 34px;
+  font-size: 18px;
+  color: rgb(209, 14, 14);
+  margin-left: -30%;
+}
+
+/* ===== HERO SLOGAN PREMIUM ===== */
+
+.hero-slogan {
+    font-size: 32px;
+    font-weight: bold;
+    color: white;
+    text-align: center;
+    margin-top: 20px;
+    letter-spacing: 2px;
+
+    /* Glow effect */
+    text-shadow: 0 0 10px rgba(255,255,255,0.4),
+                 0 0 20px #ffd700;
+
+    animation: fadeInUp 1s ease;
+}
+
+/* Second line style */
+.hero-slogan span {
+    display: inline-block;
+    margin-left: 40px; /* thoda right shift */
+    color: white;
+     
+.highlight {
+  color: #ffd700;
+  font-weight: bold;
+  box-shadow: black;
+
+ }
+}
+
+/* Animation */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== ADMISSION SECTION ===== */
+
+.admission {
+    background: linear-gradient(to right, #0a2a5e, #1e4a8a);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+    margin-top: -55px;
+}
+
+/* TITLE */
+.admission-title {
+    font-size: 36px;
+    margin-bottom: 30px;
+    margin-top: -20px;
+}
+
+.admission-title span {
+    color: orange;
+}
+
+/* INFO BOX */
+.admission-box {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    max-width: 700px;
+    margin: auto;
+    margin-bottom: 30px;
+    margin-top: 40px;
+}
+
+.admission-box p {
+    background: rgba(255,255,255,0.1);
+    padding: 12px;
+    border-radius: 8px;
+    margin-top: -20px;
+}
+
+/* BUTTON */
+.seat-btn {
+    display: inline-block;
+    background: orange;
+    color: white;
+    padding: 15px 40px;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 10px;
+    text-decoration: none;
+    margin: 20px 0;
+    margin-top: -10px;
+
+    transition: 0.3s;
+}
+
+/* HOVER EFFECT */
+.seat-btn:hover {
+    background: #ff6600;
+    transform: scale(1.05);
+}
+
+/* EXTRA */
+.admission-extra {
+    margin-top: 10px;
+}
+
+.admission-extra p {
+    margin: 5px 0;
+}
+
+/* STATS */
+.admission-stats {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    margin-top: 10px;
+    flex-wrap: wrap;
+}
+
+.admission-stats p {
+    background: rgba(255,255,255,0.1);
+    padding: 10px 20px;
+    border-radius: 8px;
+}
+
+/* ADMISSION SECTION */
+
+.admission-section {
+  max-width: 700px;
+  margin: 80px auto;
+  background: linear-gradient(135deg, #0f3c78, #1e5bb8);
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  color: white;
+}
+
+.admission-section h2 {
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+.admission-section p {
+  margin-bottom: 20px;
+}
+
+/* FORM BOX */
+.admission-section form {
+  background: #f5f7fb;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+/* INPUT */
+.admission-section input,
+.admission-section select,
+.admission-section textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: none;
+  font-size: 14px;
+}
+
+/* BUTTON */
+.admission-section button {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(to right, orange, darkorange);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.admission-section button:hover {
+  opacity: 0.9;
+}
+
+.admission-btn {
+  display: inline-block;
+  position: relative;
+  z-index: 10;
+  padding: 12px 30px;
+  background: linear-gradient(45deg, #ffcc00, #ff9900);
+  color: #000;
+  font-weight: bold;
+  font-size: 16px;
+  border-radius: 30px;
+  text-decoration: none;
+  text-align: center;
+  transition: 0.3s;
+  box-shadow: 0 4px 15px rgba(255, 165, 0, 0.6);
+}
+
+.admission-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 20px rgba(255, 165, 0, 0.9);
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+    
+ .navbar {
+    flex-direction: column;
+    text-align: center;
+ }
+
+ .navbar ul {
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+ }
+
+ .hero {
+    height: 250px;
+ }
+
+ .hero h1 {
+    font-size: 24px;
+ }
+
+ .why-box {
+    flex-direction: row;
+    align-items: center;
+ }
+
+
+ .meditation {
+    flex-direction: row;
+    text-align: row;
+  }
+
+  .meditation-text,
+  .meditation-img {
+    width: 100%;
+  }
+}
